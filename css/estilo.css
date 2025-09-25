@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  border: none;
+  outline: none;
+  font-family: "Mozilla Headline", sans-serif;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  overflow-x: hidden;
+  background-color: #121212;
+  color: #E6E8EA;
+}
+
+header {
+  margin-top: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem 9%;
+  display: flex;
+  background-color: transparent;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 3rem;
+  color: #1eff00;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.5s ease;
+}
+
+.logo:hover {
+  transform: scale(1.4);
+  color: #1eff00;
+}
+
+nav {
+  display: flex;
+  gap: 2rem;
+}
+
+nav a {
+  font-size: 1.8rem;
+  color: #C9D6DF;
+  font-weight: 400;
+  border-bottom: 3px solid transparent;
+  transition: 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: #1eff00;
+  border-bottom: 3px solid #1eff00;
+}
+
+section {
+  min-height: 40vh;
+  padding: 5rem 9% 5rem;
+}
+
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8rem;
+  flex-wrap: wrap;
+}
+
+.home .home-content h1 {
+  font-size: 5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #E6E8EA;
+}
+
+span {
+  color: #1eff00;
+}
+
+.home-content h3 {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #B2BAC2;
+}
+
+.home-content p {
+  font-size: 2rem;
+  font-weight: 600;
+  max-width: 60rem;
+  color: #D1D5DB;
+}
+
+.home-img img {
+  width: 35vh;
+  cursor: pointer;
+  transition: 0.2s ease;
+  filter: none; 
+}
+
+.home-img img:hover {
+  transform: scale(1.1);
+  filter: none;
+}
+
+.social-icons {
+  margin-top: 2rem;
+}
+
+.social-icons a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  background-color: transparent;
+  border: 2px solid #1eff00;
+  border-radius: 50%;
+  margin: 1rem 1rem 1rem 0;
+  width: 4.5rem;
+  height: 4.5rem;
+  color: #1eff00;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #1eff00;
+  color: #121212;
+  transform: scale(1.3);
+}
+
+.btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #1F2937;
+  border: 2px solid #1eff00;
+  border-radius: 4rem;
+  font-size: 1.6rem;
+  color: #1eff00;
+  letter-spacing: 0.3rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+  cursor: pointer;
+  margin-top: 2rem;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background-color: #1eff00;
+  color: #121212;
+  box-shadow: 0 0 10px #1eff00;
+}
+
+.typing-text {
+  font-size: 34px;
+  font-weight: 600;
+  min-width: 280px;
+  color: #E6E8EA;
+}
+
+.typing-text span {
+  position: relative;
+  color: #1eff00;
+}
+
+.typing-text span::before {
+  content: "Aluno";
+  color: #1eff00;
+  animation: words 10s infinite;
+}
+
+.typing-text span::after {
+  content: "";
+  background-color: transparent;
+  position: absolute;
+  width: calc(100% + 8px);
+  height: 100%;
+  border-left: 3px solid #1eff00;
+  animation: cursor 0.6s infinite;
+}
+
+@keyframes cursor {
+  0% {
+    border-left: 3px solid#1eff00;
+  }
+  50% {
+    border-left: 3px solid transparent;
+  }
+  100% {
+    border-left: 3px solid #1eff00;
+  }
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 22px;
+  cursor: pointer;
+  z-index: 101;
+}
+
+.menu-icon span {
+  display: block;
+  height: 4px;
+  background-color: #1eff00;
+  border-radius: 2px;
+}
+
+@media (max-width: 995px) {
+  .menu-icon {
+    display: flex;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    flex-direction: column;
+    background-color: #121212;
+    border: 2px solid #1eff00;
+    padding: 1rem;
+    border-radius: 1rem;
+    z-index: 100;
+  }
+
+  .menu-toggle:checked ~ .menu-icon + nav {
+    display: flex;
+  }
+
+  nav a {
+    margin: 1rem 0;
+    font-size: 2rem;
+    color: #C9D6DF;
+  }
+
+  nav a:hover,
+  nav a.active {
+    padding: 1rem;
+    border-bottom: 2px solid #1eff00;
+    color: #1eff00;
+  }
+
+  .home {
+    flex-direction: column;
+    text-align: center;
+    gap: 4rem;
+  }
+
+  .home-img img {
+    width: 60vh;
+    margin-top: 4rem;
+    filter: none;
+  }
+}
+
+.blocos h3 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  border-left: 5px solid #1eff00;
+  padding-left: 1.5rem;
+  color: #E6E8EA;
+}
+
+.cursos-planejados {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #1eff00;
+  margin-bottom: 1rem;
+}
+
+.blocos p {
+  font-size: 1.8rem;
+  line-height: 1.7;
+  color: #D1D5DB;
+}
+
+.blocos ul {
+  padding-left: 2rem;
+  list-style: disc;
+  color: #E0E3E7;
+}
+
+.blocos ul li {
+  font-size: 1.7rem;
+  line-height: 1.8;
+  color: #E0E3E7;
+}
+
+.form-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background-color: #1F2937;
+  padding: 3rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(30, 255, 0, 0.3);
+  max-width: 600px;
+  margin-top: 2rem;
+}
+
+.form-contato label {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #E6E8EA;
+}
+
+.form-contato input,
+.form-contato textarea {
+  font-size: 1.6rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #1eff00;
+  background-color: #121212;
+  color: #E6E8EA;
+  resize: none;
+}
+
+.form-contato input::placeholder,
+.form-contato textarea::placeholder {
+  color: #9CA3AF;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+  outline: none;
+  border-color: #1eff00;
+  box-shadow: 0 0 5px #1eff00;
+}
+
+.form-contato .btn {
+  width: fit-content;
+  align-self: flex-start;
+}

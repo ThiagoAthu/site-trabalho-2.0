@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thiago Paes Athu Grigio - Portfólio</title>
+    <meta name="description" content="Portfólio profissional de Thiago Paes Athu Grigio, estudante de TI e desenvolvedor front-end em formação." />
+    <meta name="keywords" content="Thiago, portfólio, desenvolvedor, TI, front-end, serviços, projetos" />
+    <meta name="author" content="Thiago Paes Athu Grigio" />
+    <link rel="stylesheet" href="./css/estilo.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Thiago Paes Athu Grigio</a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+        <label for="menu-toggle" class="menu-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#formacao">Formação</a>
+            <a href="#experiencia">Experiência</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="home">
+        <div class="home-img">
+            <img src="./img/main.png" alt="Foto do Thiago" />
+        </div>
+
+        <div class="home-content">
+            <h1>Eu sou o <span>Thiago</span></h1>
+            <h3 class="typing-texte">Estudante de TI e busco me tornar um desenvolvedor em back-end</h3>
+            <p>
+                Desde jovem, sempre tive interesse por tecnologia e programação. Estou me especializando em desenvolvimento web, e estou buscando
+                criar soluções práticas e funcionais que impactem positivamente os usuários
+            </p>
+
+            <div class="social-icons">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/ThiagoAthu" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://web.whatsapp.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+
+            <a href="#contato" class="btn">Me contrate</a>
+        </div>
+    </section>
+
+    <section id="servicos" class="blocos">
+        <h3>Serviços</h3>
+        <p>
+            Meu objetivo profissional é me tornar um desenvolvedor back-end, especializado em criar e gerenciar a lógica e os servidores que sustentam as aplicações web.
+        Atualmente, estou estudando front-end para construir uma base sólida e entender melhor como o sistema funciona de ponta a ponta, mas meu foco principal é no desenvolvimento do lado do servidor.
+        </p>
+        <ul>
+            <li>Desenvolvimento back-end com Python</li>
+            <li>Criação e gerenciamento de APIs</li>
+            <li>Configuração e otimização de bancos de dados</li>
+            <li>Implementação de segurança e autenticação de usuários</li>
+        </ul>
+    </section>
+
+    <section id="habilidades" class="blocos">
+        <h3>Habilidades Técnicas</h3>
+        <ul>
+            <li>HTML, CSS, Python</li>
+            <li>Git e GitHub</li>
+            <li>Office Basico</li>
+        </ul>
+
+        <h3>Habilidades que quero desenvolver</h3>
+        <ul>
+            <li>TypeScript</li>
+            <li>Design de Interfaces</li>
+            <li>Metodologias Ágeis</li>
+        </ul>
+    </section>
+
+    <section id="formacao" class="blocos">
+        <h3>Formação e Cursos</h3>
+        <p>
+            Técnico em Informática pelo Senac(2023-2025). Atualmente estudando desenvolvimento back-end sozinho fazendo cursos online.
+        </p>
+        <h4>Cursos planejados</h4>
+        <ul>
+            <li>Curso de Node.js + TypeScript</li>
+            <li>Banco de Dados</li>
+            <li>API RESTful e GraphQL</li>
+        </ul>
+    </section>
+
+    <section id="experiencia" class="blocos">
+        <h3>Experiência</h3>
+        <p>
+            Ainda em fase de aprendizado e desenvolvimento.
+        </p>
+    </section>
+<section id="contato" class="blocos">
+  <h3>Contato</h3>
+  <form action="https://formsubmit.co/thiago.pagrigio@senacsp.edu.br" method="POST" class="form-contato">
+
+    <input type="hidden" name="_next" value="https://thiagoathu.github.io/Site-trabalho-/" />
+    <br><br>
+    <input type="hidden" name="_captcha" value="false" />
+    <label for="nome">Nome*</label>
+    <input type="text" id="nome" name="nome" required placeholder="Seu nome completo" />
+    <label for="email">E-mail*</label>
+    <input type="email" id="email" name="email" required placeholder="seu@email.com" />
+    <label for="telefone">Telefone</label>
+    <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" />
+    <label for="mensagem">Mensagem*</label>
+    <textarea id="mensagem" name="mensagem" required placeholder="Escreva sua mensagem..."></textarea>
+
+    <button type="submit" class="btn">Enviar</button>
+  </form>
+</section>
+</body>
+</html>
